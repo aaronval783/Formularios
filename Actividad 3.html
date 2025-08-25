@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa</title>
+</head>
+
+<body>
+
+    <!--Formulario de contacto empresarial
+    Una empresa quiere un formulario de contacto para posibles clientes.
+    Utilizar por lo menos una lista y párrafo.
+    Debe solicitar:
+    - Empresa del solicitante (real)
+    - Página web de la empresa (real)
+    - Agregar imagen que represente la empresa
+    - Asunto del mensaje
+    - Mensaje detallado
+    - Utilizar checkbox
+    - Utilizar un selector de opciones
+    - Adjuntar archivo
+    - El botón Sumbit debe decir "Contacto"
+    -->
+
+    <h1>Amazon</h1>
+    <a href="https://www.amazon.com/ref=nav_bb_logo"><img src="/assets/imagenes/amazon.png" width="300"></a>
+    <h2>Formulario de Contacto👇</h2>
+    
+    <form>
+         <fieldset>
+            <legend> <strong>Formulario</strong>  </legend>
+        <fieldset>
+            <legend><strong>Datos personales</strong></legend>
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre" required>
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" id="apellido" required>
+            <label for="email">Correo Electrónico</label>
+            <input type="email" name="email" id="email" required>
+            <label for="nacimiento">Fecha de Nacimiento</label>
+            <input type="date" name="nacimiento" id="nacimiento">
+        </fieldset>
+      
+            <fieldset>
+                <legend><strong>Mensaje</strong></legend>
+            <label for="asunto">Asunto del mensaje</label>
+            <input type="text" name="asunto" id="asunto">
+            <div><label for="detalle">Mensaje Detallado</label></div>
+            <textarea name="detalle" id="detalle" cols="20" rows="5"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Archivos</strong></legend>
+            <label for="archivo">Archivo de referencia</label>
+            <input type="file" name="archivo" id="archivo">
+        </fieldset>
+        <input type="submit" value="Contacto">
+        </fieldset>
+
+    </form>
+
+
+
+
+
+</body>
+
+</html>

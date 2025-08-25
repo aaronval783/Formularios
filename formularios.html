@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+
+<body>
+    <h1>Formularios</h1>
+    <h2>input</h2>
+    <p>Nos sirve para introducir valores. Es decir, entrada de datos.</p>
+    <p>Tenemos diferentes inputs, cada uno depende del dato a ingresar. Por ejemplo;
+        Edad, Nombre, Apellido, email, DNI.
+    </p>
+    <p>Tipo de entradas</p>
+    <h3>Atributo type</h3>
+    <p>Definir el tipo de entrada de datos que vamos a utilizar en el input</p>
+    <ul>
+        <li>text: me sirve para agregar un texto (breve). Ej; Nombre, Apellido</li>
+    </ul>
+    <form action="destino.js" method="post">
+        <label for="nombre">Ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+
+        <label for="email">Dirección de email</label>
+        <input type="email" name="email" id="email">
+
+        <label for="clave">Ingrese clave</label>
+        <input type="password" name="clave" id="clave">
+
+        <label for="edad">Ingrese Edad</label>
+        <input type="number" name="edad" id="edad" min="0" max="120">
+
+        <label for="nacicimiento"> Fecha de nacicimiento</label>
+        <input type="date" name="nacicimiento" id="nacicimiento">
+
+        <label for="Comida">Comida ñoquis</label>
+        <input type="radio" name="comida" id="comida" value="ñoquis">
+
+        <label for="Comida1">Comida Ceviche</label>
+        <input type="radio" name="comida" id="comida1" value="ceviche">
+
+        <label for="futbol">Fútbol</label>
+        <input type="checkbox" name="futbol" id="futbol">
+
+        <label for="natacion">Natación</label>
+        <input type="checkbox" name="natacion" id="natacion">
+
+        <label for="color">Paleta de colores</label>
+        <input type="color" name="color" id color>
+
+        <label for="archivo">Subir un archivo</label>
+        <input type="file" name="archivo" id="archivo">
+
+        <h3>Selector de una lista</h3>
+        <p>Me ayuda a elegir un elemento en una lista de opciones</p>
+
+        <label for="equipos">Seleccionar un equipo</label>
+        <select name="equipos" id="equipos">
+            <option value="">-</option>
+            <option value="boca">Boca Juniors</option>
+            <option value="river">River Plate</option>
+            <option value="Rosario Central">Rosario Central</option>
+        </select>
+        <input type="submit" value="Enviar">
+    </form>
+
+    <h2>Organizando los campos</h2>
+    <fieldset>
+        <legend>
+            Datos personales
+        </legend>
+        <label for="nombre">Ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+        <label for="apellido">Ingrese su apellido</label>
+        <input type="text" name="apellido" id="apellido">
+        
+        <fieldset>
+            <legend>Domicilio</legend>
+
+            <div>
+                <label for="calle">Calle</label>
+                <input type="text" name="calle" id="calle">
+                <label for="puerta">Nùmero de puerta</label>
+                <input type="number" name="puerta" id="puerta">
+                <label for="localidad">Localidad y Provincia</label>
+                <input type="text" name="localidad" id="localidad">
+            </div>
+            <div>   </div>
+        </fieldset>
+    </fieldset>
+    <fieldset>
+        <legend>Comentario / Sugerencia / Reclamo</legend>
+        <label for="mensaje">Escribir el mensaje</label>
+        <textarea name="mensaje" id="mensaje" cols="20" rows="10"></textarea>
+    </fieldset>
+    
+
+</body>
+
+</html>

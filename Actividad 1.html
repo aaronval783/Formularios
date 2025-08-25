@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta</title>
+</head>
+
+<body>
+
+    <!--Un restaurante quiere evaluar la experiencia de sus clientes. Necesitan recoger:
+    - Calificación del servicio (1-5 estrellas)
+    - ¿Recomendaría el restaurante a sus amigos? (SI/NO)
+    - Comentarios adicionales-->
+
+    <h1>Restaurante</h1>
+    <h2><u>Encuesta</u> de Satifacción</h2>
+    <form action="">
+        <fieldset>
+            <legend>Nivel de satifacción</legend>
+            <label for="calificacion"><strong>Califica</strong> por ⭐</label>
+            <select name="califiacion" id="calificacion">
+                <option value="">-</option>
+                <option value="1">⭐</option>
+                <option value="2">⭐⭐</option>
+                <option value="3">⭐⭐⭐</option>
+                <option value="4">⭐⭐⭐⭐</option>
+                <option value="5">⭐⭐⭐⭐⭐</option>
+            </select>
+
+            <label for="recom">¿<strong>Recomendarías</strong> el restaurante a tus amigos?</label>
+            <select name="recomendacion" id="recom">
+                <option value="">-</option>
+                <option value="1">Por supuesto que no</option>
+                <option value="2">No lo creo</option>
+                <option value="3">Tal vez</option>
+                <option value="4">Probablemente sí</option>
+                <option value="5">Claro que Sí</option>
+            </select>
+            <fieldset>
+                <legend>Opcional</legend>
+                <label for="adicional"><strong>Comentarios adicionales</strong></label>
+                <div><textarea name="adicional" id="adicional" cols="20" rows="4"></textarea></div>
+            </fieldset>
+            <input type="submit" value="Enviar">
+        </fieldset>
+    </form>
+</body>
+
+</html>

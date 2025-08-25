@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+</head>
+<body>
+    
+    <!--Un hotel necesita un formulario para reservas. Debe incluir:
+    - Fecha de llegada
+    - Fecha de salida
+    - Número de huéspedes
+    - Tipo de habitación (Individual, Doble, Suite)
+    - Comentarios especiales (Dietas, Necesidades de accesibilidad, etc)
+    -->
+
+    <h1>Hotel</h1>
+    <h2>Formulario de Reserva</h2>
+    <form action="">
+        <fieldset>
+            <legend>Reserva</legend>
+            <fieldset>
+            
+            <legend><strong>Fechas</strong></legend>
+            <label for="llegada">Fecha de <strong>llegada</strong></label>
+            <input type="date" name="llegada" id="llegada">
+
+            <label for="salida">Fecha de <strong>salida</strong></label>
+            <input type="date" name="salida" id="salida">
+        
+        </fieldset>
+        <fieldset>
+            <legend><strong>Habitación</strong></legend>
+            <label for="cant">Número de huéspedes</label>
+            <input type="number" name="cant" id="cant">
+
+            <label for="tipo">Tipo de habitación</label>
+            <select name="tipo" id="tipo">
+            <option value="">-</option>
+            <option value="Individual">Individual</option>
+            <option value="Doble">Doble</option>
+            <option value="Suite">Suite</option>
+        </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Extra</legend>
+            <label for="extra">Comentarios especiales</label>
+            <div><textarea name="extra" id="extra" cols="25" rows="10">(Ej: Dietas, Necesidades de accesibilidad)</textarea></div>
+        </fieldset>
+        <input type="submit" value="Enviar">
+        </fieldset>
+
+    </form>
+</body>
+</html>
